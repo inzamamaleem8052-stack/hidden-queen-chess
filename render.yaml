@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: hidden-queen-chess-mp
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm run start:mp
+    healthCheckPath: /health
+    autoDeploy: true
